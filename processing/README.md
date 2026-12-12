@@ -40,4 +40,7 @@ The independent validator reads the raw workbook and CSVs, reconstructs as-of me
 
 ## Dashboard
 
-Open [index.html](../index.html) locally in a browser. It embeds the frozen outputs and supports historical replay; it is not connected to an ERP or a Power BI report. Changing CSVs does not automatically rebuild the HTML.
+- [Live interactive dashboard](https://jessieeeusie.github.io/semiconductor-supply-chain-analytics/)
+- Local viewing: open `index.html` in a web browser after downloading the repository.
+
+The dashboard embeds the frozen processed outputs and supports historical replay. It is not connected to a live ERP system or a Power BI report. Changing CSVs does not automatically rebuild the HTML.
