@@ -6,7 +6,7 @@
 
 A simulated fabless semiconductor supply chain, from stockout diagnosis and scenario analysis to actionable risk monitoring.
 
-**[Live interactive dashboard](https://YOUR-GITHUB-USERNAME.github.io/semiconductor-supply-chain-analytics/)** · [Analysis evidence](analysis/README.md) · [Data pipeline](processing/README.md)
+**[Live interactive dashboard](https://jessieeeusie.github.io/semiconductor-supply-chain-analytics/)** · [Analysis evidence](analysis/README.md) · [Data pipeline](processing/README.md)
 
 > Synthetic data (V2.2) | 8 products · 4 suppliers · Jan–Jun 2026 | Portfolio V1.0
 
