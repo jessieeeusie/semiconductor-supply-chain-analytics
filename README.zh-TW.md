@@ -6,7 +6,7 @@
 
 以模擬的 Fabless 半導體供應鏈為案例，從缺貨診斷與情境分析，延伸至可採取行動的風險監控。
 
-**[互動式儀表板](https://YOUR-GITHUB-USERNAME.github.io/semiconductor-supply-chain-analytics/)** · [分析成果](analysis/README.md) · [資料處理流程](processing/README.md)
+**[互動式儀表板](https://jessieeeusie.github.io/semiconductor-supply-chain-analytics/)** · [分析成果](analysis/README.md) · [資料處理流程](processing/README.md)
 
 > 合成資料 V2.2｜8 項產品 · 4 家供應商 · 2026 年 1–6 月｜作品集 V1.0
 
