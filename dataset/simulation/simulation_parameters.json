@@ -1,0 +1,107 @@
+{
+  "seed": 20261109,
+  "start": "2026-01-01",
+  "end": "2026-06-30",
+  "generator": "generate_data.py (V2.2; calendar-aware monthly forecast)",
+  "sku_parameters": [
+    {
+      "product_id": "P001",
+      "avg_daily_demand_assumption": "18",
+      "demand_cv_assumption": "0.128",
+      "forecast_bias_assumption": "-0.098",
+      "initial_inventory_units": "414"
+    },
+    {
+      "product_id": "P002",
+      "avg_daily_demand_assumption": "18",
+      "demand_cv_assumption": "0.121",
+      "forecast_bias_assumption": "-0.037",
+      "initial_inventory_units": "450"
+    },
+    {
+      "product_id": "P003",
+      "avg_daily_demand_assumption": "19",
+      "demand_cv_assumption": "0.18",
+      "forecast_bias_assumption": "0.093",
+      "initial_inventory_units": "570"
+    },
+    {
+      "product_id": "P004",
+      "avg_daily_demand_assumption": "18",
+      "demand_cv_assumption": "0.179",
+      "forecast_bias_assumption": "-0.06",
+      "initial_inventory_units": "522"
+    },
+    {
+      "product_id": "P005",
+      "avg_daily_demand_assumption": "15",
+      "demand_cv_assumption": "0.15",
+      "forecast_bias_assumption": "0.044",
+      "initial_inventory_units": "300"
+    },
+    {
+      "product_id": "P006",
+      "avg_daily_demand_assumption": "22",
+      "demand_cv_assumption": "0.171",
+      "forecast_bias_assumption": "0.022",
+      "initial_inventory_units": "440"
+    },
+    {
+      "product_id": "P007",
+      "avg_daily_demand_assumption": "30",
+      "demand_cv_assumption": "0.258",
+      "forecast_bias_assumption": "-0.084",
+      "initial_inventory_units": "540"
+    },
+    {
+      "product_id": "P008",
+      "avg_daily_demand_assumption": "17",
+      "demand_cv_assumption": "0.279",
+      "forecast_bias_assumption": "0.124",
+      "initial_inventory_units": "408"
+    }
+  ],
+  "supplier_delay_parameters": [
+    {
+      "supplier_id": "S01",
+      "delay_probability": "0.12",
+      "max_delay_days": "3"
+    },
+    {
+      "supplier_id": "S02",
+      "delay_probability": "0.3",
+      "max_delay_days": "6"
+    },
+    {
+      "supplier_id": "S03",
+      "delay_probability": "0.42",
+      "max_delay_days": "8"
+    },
+    {
+      "supplier_id": "S04",
+      "delay_probability": "0.2",
+      "max_delay_days": "5"
+    }
+  ],
+  "global_rules": {
+    "demand_distribution": "Gaussian sampled daily with seasonal and weekday multipliers; rounded and clipped >=0",
+    "weekend_factor": 0.86,
+    "weekday_factor": 1.06,
+    "seasonal_factor": "1 + 0.09*sin(2*pi*(month-1)/6) + 0.018*(month-1)",
+    "forecast_noise_uniform": [
+      0.975,
+      1.025
+    ],
+    "weekly_review_days": 7,
+    "order_multiple_units": 25,
+    "target_cover_days": "nominal_lead_days + 7 + max(0, safety_cover_days - 6)",
+    "receipt_order": "morning receipts, review, daily shipments",
+    "unmet_policy": "lost sales; no backlog",
+    "initial_open_purchase_orders": 0,
+    "monthly_forecast_formula": "round(base_daily_demand * sum(weekday/weekend multipliers for each calendar day in target month) * seasonal_factor * (1 + sku_bias) * uniform(0.975,1.025))",
+    "forecast_calendar_factor": "Sum known calendar day factors: weekday=1.06; weekend=0.86; no realized future demand used"
+  },
+  "development_disclosure": "Pilot used full safety-cover in order-up-to target and had no stockouts. Leaner rule was adopted as a stress-test design before V2 was frozen; no product outcome hardcoded.",
+  "version": "2.2",
+  "change_from_v2_1": "Forecast baseline now includes known weekday/weekend composition of target month; dependent PO, shipped, and inventory regenerated. Same seed and all other rules."
+}

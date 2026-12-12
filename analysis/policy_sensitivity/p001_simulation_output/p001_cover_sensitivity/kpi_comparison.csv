@@ -1,0 +1,6 @@
+﻿target_cover_days,stockout_days,unmet_units,fill_rate,avg_closing_inventory_units,avg_inventory_value_usd,po_count,ordered_units,delayed_po_count,total_customer_demand_units
+17,14,125,0.963018,82.29,25510.77,24,3025,2,3380
+18,8,71,0.978994,93.76,29064.64,25,3100,2,3380
+19,4,46,0.986391,106.59,33043.26,25,3150,2,3380
+20,2,21,0.993787,121.37,37624.75,25,3175,2,3380
+21,0,0,1.0,137.31,42567.62,25,3225,2,3380

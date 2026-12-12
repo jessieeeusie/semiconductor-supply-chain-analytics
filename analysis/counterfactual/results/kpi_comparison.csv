@@ -1,0 +1,5 @@
+﻿scenario,target_cover_days,stockout_days,unmet_units,fill_rate,avg_closing_inventory_units,avg_inventory_value_usd,po_count,ordered_units,delayed_po_count,total_customer_demand_units
+A_baseline,17,14,125,0.963018,82.29,25510.77,24,3025,2,3380
+B_perfect_forecast,17,3,21,0.993787,102.67,31827.24,25,3150,2,3380
+C_all_pos_on_time,17,9,52,0.984615,81.2,25173.37,24,3100,0,3380
+D_perfect_forecast_all_pos_on_time,17,0,0,1.0,104.17,32291.38,25,3175,0,3380

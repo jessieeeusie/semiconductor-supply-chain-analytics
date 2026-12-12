@@ -1,0 +1,9 @@
+product_id,product_name,unit_cost_usd
+P001,Controller IC,310
+P002,Connectivity IC,120
+P003,Power IC,170
+P004,Sensor Hub,310
+P005,RF Transceiver,420
+P006,Memory Interface,420
+P007,Display Driver,65
+P008,Edge AI ASIC,42

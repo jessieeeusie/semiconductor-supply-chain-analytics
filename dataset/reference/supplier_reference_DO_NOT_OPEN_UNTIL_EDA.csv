@@ -1,0 +1,5 @@
+﻿supplier_id,po_count_all_orders,late_po_count_all_orders,late_rate_all_orders,po_count_received_by_2026_06_30,late_rate_received_by_2026_06_30
+S01,75,6,0.08,72,0.083333
+S02,26,11,0.423077,24,0.416667
+S03,52,26,0.5,46,0.5
+S04,49,10,0.204082,46,0.195652

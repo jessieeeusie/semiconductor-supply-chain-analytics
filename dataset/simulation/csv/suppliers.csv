@@ -1,0 +1,5 @@
+﻿supplier_id,supplier_name,nominal_lead_days,delay_probability,max_delay_days
+S01,Synthetic Partner S01,9,0.12,3
+S02,Synthetic Partner S02,13,0.3,6
+S03,Synthetic Partner S03,17,0.42,8
+S04,Synthetic Partner S04,11,0.2,5

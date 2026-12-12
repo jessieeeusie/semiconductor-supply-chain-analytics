@@ -1,0 +1,9 @@
+﻿product_id,supplier_id,is_primary_supplier
+P001,S01,1
+P002,S04,1
+P003,S03,1
+P004,S03,1
+P005,S02,1
+P006,S01,1
+P007,S01,1
+P008,S04,1

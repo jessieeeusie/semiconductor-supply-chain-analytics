@@ -1,0 +1,9 @@
+﻿product_id,product_name,avg_daily_demand_assumption,demand_cv_assumption,forecast_bias_assumption,unit_cost_usd,initial_inventory_units
+P001,Controller IC,18,0.128,-0.098,310,414
+P002,Connectivity IC,18,0.121,-0.037,120,450
+P003,Power IC,19,0.18,0.093,170,570
+P004,Sensor Hub,18,0.179,-0.06,310,522
+P005,RF Transceiver,15,0.15,0.044,420,300
+P006,Memory Interface,22,0.171,0.022,420,440
+P007,Display Driver,30,0.258,-0.084,65,540
+P008,Edge AI ASIC,17,0.279,0.124,42,408
